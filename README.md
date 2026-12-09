@@ -29,7 +29,6 @@ Most of my work and learnings are shared openly through community contributions 
 | Project | What it does |
 | --- | --- |
 | [**scloud**](https://github.com/FlorianSLZ/scloud) | Scripts and code snippets from my blog [scloud.work](https://scloud.work) |
-| [**IntuneWin32Deployer**](https://github.com/FlorianSLZ/IntuneWin32Deployer) | Create and deploy winget and Chocolatey apps as Win32 apps to Intune with one click |
 | [**IntuneBulkMaster**](https://github.com/FlorianSLZ/IntuneBulkMaster) | PowerShell module for bulk operations on Intune devices: reboot, collect diagnostics, rotate keys, and more |
 | [**IntuneDeviceInventory**](https://github.com/FlorianSLZ/IntuneDeviceInventory) | Add custom properties to your Intune devices |
 | [**IntuneStarterKit**](https://github.com/FlorianSLZ/IntuneStarterKit) | An easy start with Intune |
